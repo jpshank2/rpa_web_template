@@ -1,0 +1,13 @@
+# Robot Framework RPA Web Login Requirements
+robotframework>=6.0
+robotframework-seleniumlibrary>=6.0
+selenium>=4.0
+webdriver-manager>=4.0
+
+# Secure credential storage (optional but recommended)
+keyring>=24.0
+
+# For automated email MFA retrieval (optional - only if using WebLoginWithEmailMFA.robot)
+# Uncomment the line below if you want to use automated email:
+# robotframework-imaplibrary2>=0.4.6
+

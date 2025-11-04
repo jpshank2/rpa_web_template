@@ -1,0 +1,56 @@
+# Sensitive RPA files - DO NOT COMMIT
+session_cookies.json
+*.csv
+
+# Robot Framework output
+output/
+log.html
+report.html
+output.xml
+selenium-screenshot-*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Credentials (if accidentally created as files)
+credentials.txt
+passwords.txt
+secrets.json
+.env
+
